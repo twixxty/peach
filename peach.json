@@ -1,0 +1,37 @@
+{
+    "manifest": {
+        "author": "twixxty",
+        "version": "1.0.0",
+        "name": "peach",
+        "updater": "https:\/\/raw.githubusercontent.com\/twixxty\/peach\/refs\/heads\/main\/peach.json"
+    },
+    "background": {
+        "url": "https:\/\/raw.githubusercontent.com\/twixxty\/peach\/refs\/heads\/main\/fdf535fd2123720c58f60656f5458d5d.jpg",
+        "blur_radius": 0,
+        "overlay_alpha": 200
+    },
+    "fonts": {
+        "ginto_bold": "https:\/\/github.com\/twixxty\/Expressive-Violet\/raw\/refs\/heads\/main\/Poppins-ExtraBoldItalic.ttf",
+        "ginto_medium": "https:\/\/github.com\/twixxty\/Expressive-Violet\/raw\/refs\/heads\/main\/Poppins-Medium.ttf",
+        "ginto_regular": "https:\/\/github.com\/twixxty\/Expressive-Violet\/raw\/refs\/heads\/main\/Poppins-Regular.ttf"
+    },
+    "simple_colors": {
+        "statusbar": 1577753,
+        "background_secondary": -15263977,
+        "background": -15066598,
+        "mention_highlight": 1269514583,
+        "accent": -1273758,
+        "active_channel": -14079703,
+        "input_background": -15066598
+    },
+    "colors": {
+        "uikit_btn_bg_color_selector_red": -7463935,
+        "primary_dark_200": -1459015,
+        "primary_dark_360": -1459015,
+        "white_800": -15066598
+    },
+    "drawable_tints": {
+        "drawable_button_grey": -4628900
+    },
+    "raws": {}
+}
